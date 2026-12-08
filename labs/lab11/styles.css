@@ -1,0 +1,68 @@
+.course-link {
+  display: inline-block;
+  color: #145b8c;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+.exercises {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.exercise {
+  min-width: 0;
+  padding: clamp(1rem, 4vw, 1.35rem);
+  border: 1px solid #d4dfe9;
+  border-radius: 0.65rem;
+  background: #fff;
+}
+
+.exercise h2 {
+  font-size: 1.25rem;
+}
+
+.exercise p {
+  margin: 0.45rem 0 0.9rem;
+  line-height: 1.5;
+}
+
+.exercise button {
+  padding: 0.65rem 1rem;
+  border: 1px solid #145b8c;
+  border-radius: 0.45rem;
+  background: #145b8c;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 650;
+}
+
+.exercise button:hover {
+  background: #104669;
+}
+
+.exercise button:focus-visible,
+.result:focus-visible {
+  outline: 3px solid #2687c8;
+  outline-offset: 3px;
+}
+
+.result {
+  max-height: 24rem;
+  margin: 0.9rem 0 0;
+  padding: 0.75rem 1rem;
+  overflow: auto;
+  border: 1px solid #d4dfe9;
+  border-radius: 0.4rem;
+  background: #f4f7fb;
+  font: 0.9rem/1.5 ui-monospace, Consolas, monospace;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.diamond-result {
+  overflow-wrap: normal;
+  white-space: pre;
+}
